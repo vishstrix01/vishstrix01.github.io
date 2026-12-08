@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishal Parvatikar</title>
+<meta name="claude:search" content="A personal portfolio website for a QA engineer focused on manual and automation testing. Visitors see a portrait, key numbers, a written test case beside its automated Java test, a six-step testing process, two Selenium project case studies with a defect report, work experience, skills and contact links. Elegant white and charcoal design with a wine-red accent. Also called a resume site, personal homepage or QA portfolio.">
+<meta name="description" content="Vishal Parvatikar, QA engineer in Bengaluru. Manual and automation testing with Java, Selenium, TestNG and REST Assured.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday professional: elegant, calm, confident
+   IDEA a well-cut suit: white shirt, charcoal cloth, one wine-red pocket square
+   PICTURE his portrait standing on the charcoal band, then a test case beside the automated test it became
+   COLOUR white #fefefe from the photo, charcoal #16171b from the suit, warm grey #f4f3f1, wine #7d1f2c as the only accent
+   TYPE Manrope throughout, JetBrains Mono only inside code
+   LAYOUT laptop: text left, portrait right standing on the proof band; phone: text, portrait, band */
+:root{color-scheme:light;--bg:#fefefe;--ink:#16171b;--mute:#5c5f66;--line:#e4e2df;--soft:#f4f3f1;--char:#16171b;--wine:#7d1f2c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,h4{letter-spacing:-.02em;margin:0;font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;text-wrap:balance;max-width:24ch;margin-bottom:10px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(52px,6.5vw,96px) max(5vw,16px)}
+.soft{background:var(--soft)}
+.plain{list-style:none;margin:0;padding:0}
+.sub{color:var(--mute);font-size:17px;margin:0 0 36px;max-width:60ch}
+a:focus-visible{outline:3px solid var(--wine);outline-offset:3px;border-radius:4px}
+.tick{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:0 max(5vw,16px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:18px 0}
+.brand{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+.top nav a:hover{text-decoration:underline 2px var(--wine);text-underline-offset:6px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0 48px;align-items:end}
+.hero-text{align-self:center;padding:24px 0 64px}
+.where{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--mute);margin:0 0 18px}
+.where i{width:8px;height:8px;border-radius:50%;background:var(--wine)}
+h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
+.role{font-size:clamp(19px,1.8vw,23px);font-weight:600;margin:14px 0 20px;color:var(--ink)}
+.lede{font-size:18px;color:var(--mute);max-width:46ch;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:background .2s}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:hover{background:var(--wine);color:#fff;box-shadow:none}
+.portrait{align-self:end;justify-self:end;width:100%;max-width:470px}
+.portrait img{display:block;width:100%;height:auto}
+@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-text{padding:12px 0 8px}.portrait{justify-self:center;max-width:380px}}
+@media (max-width:560px){.top nav{gap:0 16px}.btn{padding:0 16px}.portrait{max-width:310px}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#top">Vishal Parvatikar</a>
+      <nav aria-label="Sections"><a href="#process">How I test</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="where"><i></i>Bengaluru, open to new roles</p>
+        <h1>Vishal Parvatikar</h1>
+        <p class="role">QA Engineer, manual and automation testing</p>
+        <p class="lede">I write clear test cases, test by hand until I really understand the product, then automate the checks that matter with Java, Selenium and REST Assured.</p>
+        <div class="actions">
+          <a class="btn" href="resume.pdf">Download resume</a>
+          <a class="btn ghost" href="https://github.com/vishstrix01">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/vishal-parvatikar-22219625a">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait"><img src="photo.jpg" alt="Vishal Parvatikar in a charcoal suit and white shirt" width="720" height="857"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.proof{background:var(--char);color:#fff;padding:0 max(5vw,16px)}
+.proof dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 auto}
+.proof div{padding:30px 28px 32px;border-left:1px solid #ffffff26}
+.proof div:first-child{border-left:0;padding-left:0}
+.proof dt{font-size:clamp(34px,3.6vw,46px);font-weight:800;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.proof dd{margin:10px 0 0;color:#c9cbd0;font-size:15px;line-height:1.45;max-width:30ch}
+@media (max-width:760px){.proof dl{grid-template-columns:minmax(0,1fr)}.proof div{padding:20px 0;border-left:0;border-top:1px solid #ffffff26}.proof div:first-child{border-top:0}}
+</style>
+<section class="proof" aria-label="Key numbers">
+  <dl class="wrap">
+    <div><dt>104</dt><dd>test cases written for my two automation projects, with traceability and a bug log</dd></div>
+    <div><dt>23</dt><dd>automated UI and API tests across two Selenium frameworks on GitHub</dd></div>
+    <div><dt>1,599</dt><dd>test cases designed in six months of client testing at Avaamo.ai</dd></div>
+  </dl>
+</section>
+
+<style>
+.desk{display:grid;grid-template-columns:minmax(0,.95fr) 64px minmax(0,1.25fr);align-items:stretch;margin:0}
+.case{background:var(--soft);border-radius:16px;padding:24px}
+.case-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:10px}
+.case h3{font-size:21px;line-height:1.25;margin-bottom:16px}
+.case dl{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px 14px;margin:0;font-size:15px;line-height:1.5}
+.case dt{font-weight:700}
+.case dd{margin:0}
+.case ol{margin:0;padding-left:1.2em}
+.case mark{background:#7d1f2c1c;color:var(--ink);padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.res{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--wine)}
+.res svg{width:16px;height:16px}
+.arrow{display:grid;place-items:center;color:var(--ink)}
+.arrow svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arrow span{display:none;font-size:14px;font-weight:700}
+.ed{background:var(--char);color:#e7e8ea;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ed-h{display:flex;justify-content:space-between;gap:12px;padding:13px 20px;border-bottom:1px solid #2c2e33;font-size:13px;color:#9a9da4}
+.ed-h b{color:#fff;font-weight:600}
+.ed pre{margin:0;padding:16px 20px;font:14px/1.7 "JetBrains Mono",ui-monospace,Menlo,monospace;overflow-x:auto;flex:1;counter-reset:ln}
+.ed pre span.l{display:block;padding-left:2.6em;position:relative}
+.ed pre span.l::before{counter-increment:ln;content:counter(ln);position:absolute;left:0;width:1.6em;text-align:right;color:#55585f}
+.k{color:#e3a3ae}.s{color:#e8d3a9}.a{color:#a9b7c9}.f{color:#fff;font-weight:500}
+.run{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:13px 20px;background:#202126;font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#fefefe;color:var(--ink);font-weight:700;border-radius:999px;padding:3px 12px 3px 9px}
+.chip svg{width:15px;height:15px;color:var(--wine)}
+.chip path{stroke-dasharray:40;animation:draw .5s .5s ease-out both}
+@keyframes draw{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+.run code{font:500 14px "JetBrains Mono",ui-monospace,monospace;color:#fff;overflow-wrap:anywhere}
+.run .m{color:#9a9da4}
+.cap{margin:14px 0 0;font-size:13px;color:var(--mute)}
+@media (max-width:980px){.desk{grid-template-columns:minmax(0,1fr)}.arrow{display:flex;justify-content:center;align-items:center;gap:8px;padding:12px 0}.arrow svg{transform:rotate(90deg);width:30px;height:30px}.arrow span{display:inline}}
+@media (max-width:560px){.case{padding:18px}.case dl{grid-template-columns:minmax(0,1fr);gap:2px}.case dd{margin-bottom:8px}.ed pre{font-size:12.5px;padding:14px}}
+</style>
+<section class="band" id="craft">
+  <div class="wrap">
+    <h2>I write the test case first, then I automate it</h2>
+    <p class="sub">One real example from my ParaBank project: the manual test case I wrote, and the Selenium test it became.</p>
+    <figure class="desk" aria-label="A written test case and the automated test made from it">
+      <div class="case">
+        <div class="case-h"><span>Manual test case</span><span>Priority: high</span></div>
+        <h3>Transfer funds between my own accounts</h3>
+        <dl>
+          <dt>Before</dt><dd>Logged in, with two accounts that hold money</dd>
+          <dt>Steps</dt><dd><ol><li>Open Transfer Funds</li><li>Enter 100.00</li><li>Pick the from and to accounts</li><li>Click Transfer</li></ol></dd>
+          <dt>Expected</dt><dd>Success message shows. <mark>The from account drops by exactly 100.00 and the to account rises by exactly 100.00.</mark></dd>
+          <dt>Result</dt><dd><span class="res"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg>Passed</span></dd>
+        </dl>
+      </div>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 20h26M23 11l9 9-9 9"/></svg><span>Then automated</span></div>
+      <div class="ed">
+        <div class="ed-h"><b>TransferFundsTest.java</b><span>Selenium + TestNG</span></div>
+<pre><span class="l"><span class="a">@Test</span></span><span class="l"><span class="k">public void</span> <span class="f">transferMovesExactAmount</span>() {</span><span class="l">    BigDecimal amount = <span class="k">new</span> BigDecimal(<span class="s">"100.00"</span>);</span><span class="l">    BigDecimal fromBefore = overview.balanceOf(fromAcc);</span><span class="l">    BigDecimal toBefore = overview.balanceOf(toAcc);</span><span class="l"> </span><span class="l">    transferPage.transfer(amount, fromAcc, toAcc);</span><span class="l"> </span><span class="l">    assertEquals(overview.balanceOf(fromAcc),</span><span class="l">                 fromBefore.subtract(amount));</span><span class="l">    assertEquals(overview.balanceOf(toAcc),</span><span class="l">                 toBefore.add(amount));</span><span class="l">}</span></pre>
+        <div class="run"><span class="chip"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg>Passed</span><code>transferMovesExactAmount</code><span class="m">GitHub Actions, headless Chrome</span></div>
+      </div>
+    </figure>
+    <p class="cap">Simplified from my ParaBank test sheet and test suite.</p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:8px;counter-reset:st}
+.steps li{position:relative;padding:48px 20px 0 0}
+.steps li::before{counter-increment:st;content:counter(st);position:absolute;top:0;left:0;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:800;font-size:15px;z-index:1}
+.steps li::after{content:"";position:absolute;top:16px;left:0;right:0;height:2px;background:#d9d6d2}
+.steps li:last-child::after{display:none}
+.steps li.auto::before{background:var(--wine)}
+.steps h3{font-size:18px;line-height:1.25;margin-bottom:6px}
+.steps p{margin:0;font-size:15px;color:var(--mute)}
+@media (max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}}
+@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr);row-gap:0}.steps li{padding:3px 0 24px 52px}.steps li::after{display:block;top:0;bottom:0;left:16px;right:auto;width:2px;height:auto}.steps li:last-child::after{display:none}}
+</style>
+<section class="band soft" id="process">
+  <div class="wrap">
+    <h2>How I test, on every project</h2>
+    <p class="sub">The same six steps, whether it's a demo bank or a hospital's patient assistant. The last two are where automation takes over.</p>
+    <ol class="plain steps">
+      <li><h3>Read the requirement</h3><p>Find what's unclear before testing starts.</p></li>
+      <li><h3>Write test cases</h3><p>Positive, negative and edge cases, mapped in a traceability matrix.</p></li>
+      <li><h3>Test by hand</h3><p>Use the product the way a real user would.</p></li>
+      <li><h3>Log defects</h3><p>Clear steps, expected and actual result, and evidence.</p></li>
+      <li class="auto"><h3>Automate the stable checks</h3><p>Selenium and REST Assured with the Page Object Model.</p></li>
+      <li class="auto"><h3>Run on every change</h3><p>Regression in CI, so fixed bugs stay fixed.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px;padding:40px 0 48px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:2px solid var(--ink)}
+.proj h3{font-size:26px;line-height:1.2;margin-bottom:6px}
+.stack{color:var(--mute);font-size:15px;margin:0 0 22px}
+.story{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px 20px;margin:0 0 24px}
+.story dt{font-weight:700}
+.story dd{margin:0;max-width:62ch}
+.link{display:inline-block;padding:8px 0;color:var(--ink);font-weight:700;text-decoration:underline 2px var(--wine);text-underline-offset:6px}
+.link:hover{color:var(--wine)}
+.suite{border:1px solid var(--line);border-radius:16px;overflow:hidden;align-self:start;background:#fff}
+.suite-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;margin:0;padding:16px 20px;background:var(--char);color:#c9cbd0;font-size:14px}
+.suite-h b{font-size:21px;font-weight:800;color:#fff;letter-spacing:-.01em}
+.suite li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:12px;align-items:start;padding:11px 20px;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.suite li:first-child{border-top:0}
+.suite li svg{width:18px;height:18px;margin-top:2px;color:var(--wine)}
+.tag{font-size:13px;color:var(--mute);white-space:nowrap}
+.bug{grid-column:1/-1;background:var(--soft);border-radius:16px;padding:22px 24px}
+.bug-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-bottom:14px}
+.bug-h small{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.bug-h h4{font-size:18px;line-height:1.35;font-weight:700;max-width:50ch}
+.status{font-size:13px;font-weight:700;color:var(--wine);border:1.5px solid var(--wine);border-radius:999px;padding:3px 12px;white-space:nowrap;align-self:start}
+.bug dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px;margin:0;font-size:15px}
+.bug dt{font-weight:700;margin-bottom:2px}
+.bug dd{margin:0;color:var(--mute)}
+@media (max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}.bug dl{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.story{grid-template-columns:minmax(0,1fr);gap:2px}.story dd{margin-bottom:12px}.bug{padding:18px}}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Two automation projects, built like real test suites</h2>
+    <p class="sub">Both are public on GitHub with the code, the written test cases and the steps to run them.</p>
+
+    <article class="proj">
+      <div>
+        <h3>ParaBank test automation</h3>
+        <p class="stack">Java 17, Selenium WebDriver, TestNG, Maven, REST Assured, ExtentReports, GitHub Actions</p>
+        <dl class="story">
+          <dt>The app</dt><dd>ParaBank, a demo online bank by Parasoft. Money moves between accounts, so every number has to be exact.</dd>
+          <dt>Manual work</dt><dd>80 test cases across 30 scenarios, a 50-row test data sheet, an API endpoint sheet, a traceability matrix and a bug log, all written before the code.</dd>
+          <dt>Automation</dt><dd>Page Object Model with 7 page classes and explicit waits, a fresh customer for every test, data-driven runs with TestNG DataProviders, and REST Assured tests for the bank's API.</dd>
+          <dt>Reporting and CI</dt><dd>Failure screenshots inside an ExtentReports HTML report. GitHub Actions runs the full suite in headless Chrome on every push.</dd>
+        </dl>
+        <a class="link" href="https://github.com/vishstrix01/parabank-test-automation">See the code on GitHub</a>
+      </div>
+      <div class="suite">
+        <p class="suite-h"><b>15 tests passing</b><span>11 UI, 3 API, 1 UI and API</span></p>
+        <ul class="plain">
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Open a checking and a savings account</span><span class="tag">UI</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Transfer funds, then check both balances to the cent</span><span class="tag">UI</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Pay three different bills, balance checked each time</span><span class="tag">UI</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Log in with valid details, get 200 OK</span><span class="tag">API</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Log in with a wrong password, get rejected</span><span class="tag">API</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Accounts list shows only this customer's accounts</span><span class="tag">API</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>After a transfer, the UI and the API show the same balance</span><span class="tag">UI + API</span></li>
+        </ul>
+      </div>
+      <div class="bug">
+        <div class="bug-h"><div><small>From my ParaBank bug log</small><h4>Account balances can go below zero, and no overdraft rule is documented</h4></div><span class="status">Needs clarification</span></div>
+        <dl>
+          <div><dt>Observed</dt><dd>Accounts in ParaBank can show negative balances.</dd></div>
+          <div><dt>Expected</dt><dd>Either transfers beyond the balance are blocked, or the overdraft limit is written down.</dd></div>
+          <div><dt>Why not a bug yet</dt><dd>The spec doesn't say which is right, so I raised it as a question instead of guessing.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>SauceDemo test automation</h3>
+        <p class="stack">Java 17, Selenium WebDriver, TestNG, Maven</p>
+        <dl class="story">
+          <dt>The app</dt><dd>SauceDemo, a practice online shop made for testers.</dd>
+          <dt>Manual work</dt><dd>24 test cases for login, cart and checkout, in a test sheet with a summary tab.</dd>
+          <dt>Automation</dt><dd>Page Object Model with explicit waits, and a base test that opens and closes the browser around every test.</dd>
+          <dt>Flaky test fixed</dt><dd>One cart test failed only sometimes. The page redrew the cart while the test was reading it. I made the test wait for the cart and retry the read, which fixed it.</dd>
+        </dl>
+        <a class="link" href="https://github.com/vishstrix01/testverse">See the code on GitHub</a>
+      </div>
+      <div class="suite">
+        <p class="suite-h"><b>8 tests passing</b><span>my first framework</span></p>
+        <ul class="plain">
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Login checks</span><span class="tag">4 tests</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Cart checks</span><span class="tag">3 tests</span></li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l5.5 5.5L20.5 5.5"/></svg><span>Checkout from login to order confirmation</span><span class="tag">1 test</span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 56px}
+.meta{margin:16px 0 0;font-size:16px;color:var(--mute)}
+.meta b{display:block;font-weight:700;color:var(--ink)}
+.exp-body>p{font-size:18px;margin:0 0 30px;max-width:62ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.cols h3,.skills h3,.after h3{font-size:19px;margin-bottom:8px}
+.cols li{padding:10px 0;border-top:1px solid #dcd9d5}
+.skills li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+@media (max-width:900px){.exp{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band soft" id="experience">
+  <div class="wrap exp">
+    <div>
+      <h2>Six months of hands-on client testing</h2>
+      <p class="meta"><b>AI Quality Engineer, Avaamo.ai</b>Bengaluru, Apr 2026 to Oct 2026</p>
+    </div>
+    <div class="exp-body">
+      <p>I tested patient assistants for two US hospital clients, on web chat and voice calls: appointments, medication refills and bill payments. Most of my work was careful manual testing, backed by regression runs on in-house automation tools.</p>
+      <div class="cols">
+        <div>
+          <h3>Testing I did</h3>
+          <ul class="plain">
+            <li>Designed test scenarios and wrote 1,599 test cases, 777 and 822 for the two clients</li>
+            <li>Functional, positive, negative, edge-case and end-to-end testing</li>
+            <li>Regression runs with Avaamo Harness and the in-house regression tool, including automated regression for bill pay</li>
+            <li>Retested every fix before closing it</li>
+            <li>Verification against requirements and validation against user needs</li>
+            <li>Layout checks on mobile and desktop browsers</li>
+          </ul>
+        </div>
+        <div>
+          <h3>What came out of it</h3>
+          <ul class="plain">
+            <li>Final regression pass rates above 97% and 99.2%</li>
+            <li>A traceability matrix so every business scenario was covered</li>
+            <li>Test reports for stakeholders and a live demo for the client during UAT</li>
+            <li>A bill-pay change I suggested: read the last three payments on request instead of the whole history</li>
+            <li>Chatbot-specific checks too: made-up answers, guardrails, topic switches and voice input</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin-top:28px}
+.after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.after p{margin:0;max-width:60ch}
+@media (max-width:1000px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.skills,.after{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>What I work with</h2>
+    <div class="skills">
+      <div><h3>Manual testing</h3><ul class="plain">
+        <li>Test planning and test case design</li>
+        <li>Functional, regression and end-to-end testing</li>
+        <li>Positive, negative and edge cases</li>
+        <li>Cross-browser and compatibility testing</li>
+        <li>Defect reporting and retesting</li>
+        <li>Traceability matrix (RTM)</li>
+        <li>UAT support</li>
+      </ul></div>
+      <div><h3>Automation</h3><ul class="plain">
+        <li>Java</li>
+        <li>Selenium WebDriver</li>
+        <li>TestNG and Maven</li>
+        <li>Page Object Model</li>
+        <li>ExtentReports</li>
+        <li>GitHub Actions</li>
+      </ul></div>
+      <div><h3>API and data</h3><ul class="plain">
+        <li>REST Assured</li>
+        <li>Postman</li>
+        <li>Status code and response checks</li>
+        <li>SQL</li>
+      </ul></div>
+      <div><h3>Tools</h3><ul class="plain">
+        <li>Git and GitHub</li>
+        <li>Jira and Trello</li>
+        <li>Claude and ChatGPT for test design</li>
+        <li>Claude Code and Codex</li>
+      </ul></div>
+    </div>
+    <div class="after">
+      <div><h3>Learning now</h3><p>Playwright and Cucumber BDD, with new projects on the way to GitHub.</p></div>
+      <div><h3>Education</h3><p>BE in Mechanical Engineering, Nitte Meenakshi Institute of Technology (VTU), 2021 to 2025. Electives in C, Java and software testing.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{background:var(--char);color:#fff}
+.end h2{max-width:22ch}
+.links{margin-top:30px;max-width:760px}
+.links li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:15px 0;border-top:1px solid #ffffff26}
+.links li:last-child{border-bottom:1px solid #ffffff26}
+.links span{color:#9a9da4}
+.links a{color:#fff;font-weight:600;overflow-wrap:anywhere;text-decoration:underline 2px #c2566a;text-underline-offset:6px}
+.end .fine{margin:30px 0 0;color:#9a9da4;font-size:14px}
+@media (max-width:480px){.links li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band end" id="contact">
+  <div class="wrap">
+    <h2>Hiring for manual or automation testing? I'd like to hear about it.</h2>
+    <ul class="plain links">
+      <li><span>Email</span><a href="mailto:vishalparvatikar87@gmail.com">vishalparvatikar87@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/vishal-parvatikar-22219625a">linkedin.com/in/vishal-parvatikar-22219625a</a></li>
+      <li><span>GitHub</span><a href="https://github.com/vishstrix01">github.com/vishstrix01</a></li>
+    </ul>
+    <p class="fine">Based in Bengaluru. © 2026 Vishal Parvatikar</p>
+  </div>
+</section>
+
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vishal Parvatikar</title>
-<meta name="claude:search" content="A personal portfolio website for a QA engineer focused on manual and automation testing. Visitors see a portrait, key numbers, a written test case beside its automated Java test, a six-step testing process, two Selenium project case studies with a defect report, work experience, skills and contact links. Elegant white and charcoal design with a wine-red accent. Also called a resume site, personal homepage or QA portfolio.">
+<meta name="claude:search" content="A personal portfolio website for a QA engineer focused on manual and automation testing. Visitors see a portrait, key numbers, a written test case beside its automated Java test, a six-step testing process, two Selenium project case studies with a defect report, AI assistant testing experience, skills and contact links. Elegant white and charcoal design with a wine-red accent. Also called a resume site, personal homepage or QA portfolio.">
 <meta name="description" content="Vishal Parvatikar, QA engineer in Bengaluru. Manual and automation testing with Java, Selenium, TestNG and REST Assured.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -283,17 +283,36 @@ h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
 .cols h3,.skills h3,.after h3{font-size:19px;margin-bottom:8px}
 .cols li{padding:10px 0;border-top:1px solid #dcd9d5}
 .skills li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.ai{margin:0 0 32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#fff;border:1px solid #dcd9d5;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 @media (max-width:900px){.exp{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band soft" id="experience">
   <div class="wrap exp">
     <div>
-      <h2>Six months of hands-on client testing</h2>
+      <h2>Six months testing AI-powered assistants</h2>
       <p class="meta"><b>AI Quality Engineer, Avaamo.ai</b>Bengaluru, Apr 2026 to Oct 2026</p>
     </div>
     <div class="exp-body">
-      <p>I tested patient assistants for two US hospital clients, on web chat and voice calls: appointments, medication refills and bill payments. Most of my work was careful manual testing, backed by regression runs on in-house automation tools.</p>
+      <p>I tested LLM-based, AI-powered patient assistants for two US hospital clients, on web chat and voice calls: appointments, medication refills and bill payments. The work combined careful manual testing with regression runs on in-house automation tools.</p>
+      <div class="ai">
+        <h3>AI quality checks I ran</h3>
+        <ul class="plain chips">
+          <li>Hallucination testing</li>
+          <li>Groundedness</li>
+          <li>Faithfulness to source</li>
+          <li>RAG answer validation</li>
+          <li>Guardrails and safe refusals</li>
+          <li>Agentic AI behaviour</li>
+          <li>Out-of-scope handling</li>
+          <li>Context switching</li>
+          <li>Multi-intent conversations</li>
+          <li>Missing or changed entities</li>
+          <li>Voice and IVR flows</li>
+        </ul>
+      </div>
       <div class="cols">
         <div>
           <h3>Testing I did</h3>
@@ -313,7 +332,7 @@ h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
             <li>A traceability matrix so every business scenario was covered</li>
             <li>Test reports for stakeholders and a live demo for the client during UAT</li>
             <li>A bill-pay change I suggested: read the last three payments on request instead of the whole history</li>
-            <li>Chatbot-specific checks too: made-up answers, guardrails, topic switches and voice input</li>
+            <li>Checked that answers stayed grounded in the client's knowledge base, with no made-up facts</li>
           </ul>
         </div>
       </div>
@@ -322,10 +341,10 @@ h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
 </section>
 
 <style>
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin-top:28px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:28px 32px;margin-top:28px}
 .after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
 .after p{margin:0;max-width:60ch}
-@media (max-width:1000px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 @media (max-width:560px){.skills,.after{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="skills">
@@ -355,11 +374,16 @@ h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
         <li>Status code and response checks</li>
         <li>SQL</li>
       </ul></div>
+      <div><h3>AI testing</h3><ul class="plain">
+        <li>LLM and AI assistant testing</li>
+        <li>Hallucination, groundedness and faithfulness</li>
+        <li>RAG and guardrail testing</li>
+        <li>Agentic AI behaviour</li>
+        <li>Claude, ChatGPT, Claude Code and Codex</li>
+      </ul></div>
       <div><h3>Tools</h3><ul class="plain">
         <li>Git and GitHub</li>
         <li>Jira and Trello</li>
-        <li>Claude and ChatGPT for test design</li>
-        <li>Claude Code and Codex</li>
       </ul></div>
     </div>
     <div class="after">
@@ -385,6 +409,7 @@ h1{font-size:clamp(44px,5.6vw,74px);line-height:1;letter-spacing:-.035em}
     <h2>Hiring for manual or automation testing? I'd like to hear about it.</h2>
     <ul class="plain links">
       <li><span>Email</span><a href="mailto:vishalparvatikar87@gmail.com">vishalparvatikar87@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+918884323883">+91 88843 23883</a></li>
       <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/vishal-parvatikar-22219625a">linkedin.com/in/vishal-parvatikar-22219625a</a></li>
       <li><span>GitHub</span><a href="https://github.com/vishstrix01">github.com/vishstrix01</a></li>
     </ul>
